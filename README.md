@@ -1,0 +1,4 @@
+# Seveso Disaster short
+Queue 5 #16 cartoon 3D short: Seveso Disaster (1976) — ICMESA plant in Meda, reactor runaway, safety disc burst at lunchtime on 10 July 1976, white TCDD dioxin cloud over Seveso gardens, withered leaves and thousands of small animals lost (never shown), chloracne clinic, scientists identify it, three zones and 700+ evacuated, picnic-blanket analogy, soil cleanup into an oak forest park, Seveso Directive, oaks callback. Respectful, no victim jokes.
+Composition SevesoShort, 2087 frames, 30 fps, 2K 1440x2560 final.
+Workflow: ~/workspace/seveso-workflow-render.yml (add via GitHub web UI, trigger, watchman). 20 chunks, env-mode CHUNK_START/CHUNK_END/SCALE=1.3333, %05d.jpeg stitch, -framerate 30 before -i, no -shortest. GitHub is the render platform. Repo najeebkhan1075/seveso-short (no workflow files in repo push).

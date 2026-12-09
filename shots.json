@@ -1,0 +1,86 @@
+{
+ "duration_s": 69.558,
+ "flash": [
+  126,
+  130
+ ],
+ "fps": 30,
+ "note": "1 hook white cloud over gardens, 2 quiet Saturday Seveso, 3 ICMESA plant Meda, 4 reactor stopped heat cooking, 5 no cooling runaway gauge, 6 disc bursts cloud vents, 7 dioxin settles gardens, 8 leaves wither empty coop, 9 clinic chloracne care, 10 scientists lab zone map, 11 three zones evacuation bus, 12 picnic blanket analogy, 13 cleanup excavator oak park, 14 Seveso Directive EU golden, 15 oaks golden callback",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 126
+  },
+  {
+   "id": 2,
+   "a": 126,
+   "b": 280
+  },
+  {
+   "id": 3,
+   "a": 280,
+   "b": 428
+  },
+  {
+   "id": 4,
+   "a": 428,
+   "b": 566
+  },
+  {
+   "id": 5,
+   "a": 566,
+   "b": 689
+  },
+  {
+   "id": 6,
+   "a": 689,
+   "b": 804
+  },
+  {
+   "id": 7,
+   "a": 804,
+   "b": 924
+  },
+  {
+   "id": 8,
+   "a": 924,
+   "b": 1063
+  },
+  {
+   "id": 9,
+   "a": 1063,
+   "b": 1174
+  },
+  {
+   "id": 10,
+   "a": 1174,
+   "b": 1341
+  },
+  {
+   "id": 11,
+   "a": 1341,
+   "b": 1485
+  },
+  {
+   "id": 12,
+   "a": 1485,
+   "b": 1656
+  },
+  {
+   "id": 13,
+   "a": 1656,
+   "b": 1804
+  },
+  {
+   "id": 14,
+   "a": 1804,
+   "b": 1928
+  },
+  {
+   "id": 15,
+   "a": 1928,
+   "b": 2087
+  }
+ ]
+}

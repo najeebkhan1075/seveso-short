@@ -1,0 +1,1062 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.084
+ },
+ {
+  "word": "white",
+  "start": 0.124,
+  "end": 0.375
+ },
+ {
+  "word": "cloud",
+  "start": 0.415,
+  "end": 0.666
+ },
+ {
+  "word": "drifted",
+  "start": 0.706,
+  "end": 1.04
+ },
+ {
+  "word": "over",
+  "start": 1.08,
+  "end": 1.289
+ },
+ {
+  "word": "an",
+  "start": 1.329,
+  "end": 1.455
+ },
+ {
+  "word": "Italian",
+  "start": 1.495,
+  "end": 1.83
+ },
+ {
+  "word": "town,",
+  "start": 1.87,
+  "end": 2.121
+ },
+ {
+  "word": "and",
+  "start": 2.161,
+  "end": 2.328
+ },
+ {
+  "word": "its",
+  "start": 2.368,
+  "end": 2.535
+ },
+ {
+  "word": "gardens",
+  "start": 2.575,
+  "end": 2.91
+ },
+ {
+  "word": "turned",
+  "start": 2.95,
+  "end": 3.243
+ },
+ {
+  "word": "poisonous",
+  "start": 3.283,
+  "end": 3.701
+ },
+ {
+  "word": "overnight.",
+  "start": 3.741,
+  "end": 4.201
+ },
+ {
+  "word": "On",
+  "start": 4.201,
+  "end": 4.326
+ },
+ {
+  "word": "the",
+  "start": 4.366,
+  "end": 4.533
+ },
+ {
+  "word": "tenth",
+  "start": 4.573,
+  "end": 4.823
+ },
+ {
+  "word": "of",
+  "start": 4.863,
+  "end": 4.989
+ },
+ {
+  "word": "July,",
+  "start": 5.029,
+  "end": 5.279
+ },
+ {
+  "word": "nineteen",
+  "start": 5.319,
+  "end": 5.694
+ },
+ {
+  "word": "seventy-six,",
+  "start": 5.734,
+  "end": 6.277
+ },
+ {
+  "word": "families",
+  "start": 6.317,
+  "end": 6.692
+ },
+ {
+  "word": "in",
+  "start": 6.732,
+  "end": 6.858
+ },
+ {
+  "word": "Seveso,",
+  "start": 6.898,
+  "end": 7.231
+ },
+ {
+  "word": "near",
+  "start": 7.271,
+  "end": 7.48
+ },
+ {
+  "word": "Milan,",
+  "start": 7.52,
+  "end": 7.812
+ },
+ {
+  "word": "were",
+  "start": 7.852,
+  "end": 8.061
+ },
+ {
+  "word": "enjoying",
+  "start": 8.101,
+  "end": 8.476
+ },
+ {
+  "word": "a",
+  "start": 8.516,
+  "end": 8.6
+ },
+ {
+  "word": "quiet",
+  "start": 8.64,
+  "end": 8.89
+ },
+ {
+  "word": "Saturday.",
+  "start": 8.93,
+  "end": 9.347
+ },
+ {
+  "word": "Next",
+  "start": 9.347,
+  "end": 9.575
+ },
+ {
+  "word": "door",
+  "start": 9.615,
+  "end": 9.842
+ },
+ {
+  "word": "in",
+  "start": 9.882,
+  "end": 10.018
+ },
+ {
+  "word": "Meda,",
+  "start": 10.058,
+  "end": 10.331
+ },
+ {
+  "word": "the",
+  "start": 10.371,
+  "end": 10.553
+ },
+ {
+  "word": "ICMESA",
+  "start": 10.593,
+  "end": 10.911
+ },
+ {
+  "word": "chemical",
+  "start": 10.951,
+  "end": 11.36
+ },
+ {
+  "word": "plant",
+  "start": 11.4,
+  "end": 11.673
+ },
+ {
+  "word": "made",
+  "start": 11.713,
+  "end": 11.94
+ },
+ {
+  "word": "ingredients",
+  "start": 11.98,
+  "end": 12.526
+ },
+ {
+  "word": "for",
+  "start": 12.566,
+  "end": 12.748
+ },
+ {
+  "word": "disinfectants",
+  "start": 12.788,
+  "end": 13.424
+ },
+ {
+  "word": "and",
+  "start": 13.464,
+  "end": 13.646
+ },
+ {
+  "word": "weedkillers.",
+  "start": 13.686,
+  "end": 14.277
+ },
+ {
+  "word": "A",
+  "start": 14.277,
+  "end": 14.379
+ },
+ {
+  "word": "batch",
+  "start": 14.419,
+  "end": 14.723
+ },
+ {
+  "word": "had",
+  "start": 14.763,
+  "end": 14.965
+ },
+ {
+  "word": "stopped",
+  "start": 15.005,
+  "end": 15.41
+ },
+ {
+  "word": "early.",
+  "start": 15.45,
+  "end": 15.805
+ },
+ {
+  "word": "Inside",
+  "start": 15.805,
+  "end": 16.125
+ },
+ {
+  "word": "one",
+  "start": 16.165,
+  "end": 16.348
+ },
+ {
+  "word": "reactor,",
+  "start": 16.388,
+  "end": 16.8
+ },
+ {
+  "word": "leftover",
+  "start": 16.84,
+  "end": 17.252
+ },
+ {
+  "word": "heat",
+  "start": 17.292,
+  "end": 17.521
+ },
+ {
+  "word": "kept",
+  "start": 17.561,
+  "end": 17.79
+ },
+ {
+  "word": "cooking",
+  "start": 17.83,
+  "end": 18.197
+ },
+ {
+  "word": "the",
+  "start": 18.237,
+  "end": 18.42
+ },
+ {
+  "word": "mixture.",
+  "start": 18.46,
+  "end": 18.872
+ },
+ {
+  "word": "With",
+  "start": 18.872,
+  "end": 19.072
+ },
+ {
+  "word": "no",
+  "start": 19.112,
+  "end": 19.233
+ },
+ {
+  "word": "cooling,",
+  "start": 19.273,
+  "end": 19.634
+ },
+ {
+  "word": "the",
+  "start": 19.674,
+  "end": 19.835
+ },
+ {
+  "word": "temperature",
+  "start": 19.875,
+  "end": 20.356
+ },
+ {
+  "word": "climbed,",
+  "start": 20.396,
+  "end": 20.758
+ },
+ {
+  "word": "and",
+  "start": 20.798,
+  "end": 20.958
+ },
+ {
+  "word": "a",
+  "start": 20.998,
+  "end": 21.079
+ },
+ {
+  "word": "runaway",
+  "start": 21.119,
+  "end": 21.44
+ },
+ {
+  "word": "reaction",
+  "start": 21.48,
+  "end": 21.841
+ },
+ {
+  "word": "began",
+  "start": 21.881,
+  "end": 22.122
+ },
+ {
+  "word": "building",
+  "start": 22.162,
+  "end": 22.523
+ },
+ {
+  "word": "pressure.",
+  "start": 22.563,
+  "end": 22.965
+ },
+ {
+  "word": "At",
+  "start": 22.965,
+  "end": 23.096
+ },
+ {
+  "word": "lunchtime,",
+  "start": 23.136,
+  "end": 23.617
+ },
+ {
+  "word": "a",
+  "start": 23.657,
+  "end": 23.745
+ },
+ {
+  "word": "safety",
+  "start": 23.785,
+  "end": 24.091
+ },
+ {
+  "word": "disc",
+  "start": 24.131,
+  "end": 24.35
+ },
+ {
+  "word": "burst,",
+  "start": 24.39,
+  "end": 24.696
+ },
+ {
+  "word": "venting",
+  "start": 24.736,
+  "end": 25.087
+ },
+ {
+  "word": "a",
+  "start": 25.127,
+  "end": 25.214
+ },
+ {
+  "word": "cloud",
+  "start": 25.254,
+  "end": 25.517
+ },
+ {
+  "word": "for",
+  "start": 25.557,
+  "end": 25.732
+ },
+ {
+  "word": "about",
+  "start": 25.772,
+  "end": 26.034
+ },
+ {
+  "word": "twenty",
+  "start": 26.074,
+  "end": 26.381
+ },
+ {
+  "word": "minutes.",
+  "start": 26.421,
+  "end": 26.815
+ },
+ {
+  "word": "Hidden",
+  "start": 26.815,
+  "end": 27.173
+ },
+ {
+  "word": "inside",
+  "start": 27.213,
+  "end": 27.572
+ },
+ {
+  "word": "was",
+  "start": 27.612,
+  "end": 27.816
+ },
+ {
+  "word": "TCDD",
+  "start": 27.856,
+  "end": 28.113
+ },
+ {
+  "word": "dioxin,",
+  "start": 28.153,
+  "end": 28.562
+ },
+ {
+  "word": "among",
+  "start": 28.602,
+  "end": 28.91
+ },
+ {
+  "word": "the",
+  "start": 28.95,
+  "end": 29.154
+ },
+ {
+  "word": "most",
+  "start": 29.194,
+  "end": 29.45
+ },
+ {
+  "word": "toxic",
+  "start": 29.49,
+  "end": 29.798
+ },
+ {
+  "word": "substances",
+  "start": 29.838,
+  "end": 30.401
+ },
+ {
+  "word": "known.",
+  "start": 30.441,
+  "end": 30.8
+ },
+ {
+  "word": "At",
+  "start": 30.8,
+  "end": 30.976
+ },
+ {
+  "word": "first,",
+  "start": 31.016,
+  "end": 31.428
+ },
+ {
+  "word": "nobody",
+  "start": 31.468,
+  "end": 31.88
+ },
+ {
+  "word": "knew.",
+  "start": 31.92,
+  "end": 32.273
+ },
+ {
+  "word": "Then",
+  "start": 32.273,
+  "end": 32.513
+ },
+ {
+  "word": "leaves",
+  "start": 32.553,
+  "end": 32.888
+ },
+ {
+  "word": "withered,",
+  "start": 32.928,
+  "end": 33.408
+ },
+ {
+  "word": "and",
+  "start": 33.448,
+  "end": 33.639
+ },
+ {
+  "word": "thousands",
+  "start": 33.679,
+  "end": 34.159
+ },
+ {
+  "word": "of",
+  "start": 34.199,
+  "end": 34.342
+ },
+ {
+  "word": "small",
+  "start": 34.382,
+  "end": 34.67
+ },
+ {
+  "word": "animals",
+  "start": 34.71,
+  "end": 35.093
+ },
+ {
+  "word": "died.",
+  "start": 35.133,
+  "end": 35.421
+ },
+ {
+  "word": "Children",
+  "start": 35.421,
+  "end": 35.764
+ },
+ {
+  "word": "developed",
+  "start": 35.804,
+  "end": 36.185
+ },
+ {
+  "word": "chloracne,",
+  "start": 36.225,
+  "end": 36.644
+ },
+ {
+  "word": "a",
+  "start": 36.684,
+  "end": 36.76
+ },
+ {
+  "word": "painful",
+  "start": 36.8,
+  "end": 37.105
+ },
+ {
+  "word": "skin",
+  "start": 37.145,
+  "end": 37.336
+ },
+ {
+  "word": "condition,",
+  "start": 37.376,
+  "end": 37.795
+ },
+ {
+  "word": "and",
+  "start": 37.835,
+  "end": 37.987
+ },
+ {
+  "word": "hundreds",
+  "start": 38.027,
+  "end": 38.37
+ },
+ {
+  "word": "needed",
+  "start": 38.41,
+  "end": 38.677
+ },
+ {
+  "word": "treatment.",
+  "start": 38.717,
+  "end": 39.136
+ },
+ {
+  "word": "Luckily,",
+  "start": 39.136,
+  "end": 39.563
+ },
+ {
+  "word": "scientists",
+  "start": 39.603,
+  "end": 40.126
+ },
+ {
+  "word": "identified",
+  "start": 40.166,
+  "end": 40.689
+ },
+ {
+  "word": "the",
+  "start": 40.729,
+  "end": 40.919
+ },
+ {
+  "word": "dioxin.",
+  "start": 40.959,
+  "end": 41.339
+ },
+ {
+  "word": "Unluckily,",
+  "start": 41.339,
+  "end": 41.824
+ },
+ {
+  "word": "it",
+  "start": 41.864,
+  "end": 41.996
+ },
+ {
+  "word": "had",
+  "start": 42.036,
+  "end": 42.213
+ },
+ {
+  "word": "already",
+  "start": 42.253,
+  "end": 42.606
+ },
+ {
+  "word": "settled",
+  "start": 42.646,
+  "end": 42.998
+ },
+ {
+  "word": "across",
+  "start": 43.038,
+  "end": 43.347
+ },
+ {
+  "word": "eighteen",
+  "start": 43.387,
+  "end": 43.784
+ },
+ {
+  "word": "square",
+  "start": 43.824,
+  "end": 44.133
+ },
+ {
+  "word": "kilometres.",
+  "start": 44.173,
+  "end": 44.702
+ },
+ {
+  "word": "Officials",
+  "start": 44.702,
+  "end": 45.244
+ },
+ {
+  "word": "drew",
+  "start": 45.284,
+  "end": 45.554
+ },
+ {
+  "word": "three",
+  "start": 45.594,
+  "end": 45.919
+ },
+ {
+  "word": "zones.",
+  "start": 45.959,
+  "end": 46.338
+ },
+ {
+  "word": "More",
+  "start": 46.338,
+  "end": 46.542
+ },
+ {
+  "word": "than",
+  "start": 46.582,
+  "end": 46.786
+ },
+ {
+  "word": "seven",
+  "start": 46.826,
+  "end": 47.071
+ },
+ {
+  "word": "hundred",
+  "start": 47.111,
+  "end": 47.437
+ },
+ {
+  "word": "people",
+  "start": 47.477,
+  "end": 47.763
+ },
+ {
+  "word": "closest",
+  "start": 47.803,
+  "end": 48.13
+ },
+ {
+  "word": "to",
+  "start": 48.17,
+  "end": 48.292
+ },
+ {
+  "word": "the",
+  "start": 48.332,
+  "end": 48.495
+ },
+ {
+  "word": "plant",
+  "start": 48.535,
+  "end": 48.78
+ },
+ {
+  "word": "were",
+  "start": 48.82,
+  "end": 49.024
+ },
+ {
+  "word": "evacuated.",
+  "start": 49.064,
+  "end": 49.513
+ },
+ {
+  "word": "Dioxin",
+  "start": 49.513,
+  "end": 49.866
+ },
+ {
+  "word": "was",
+  "start": 49.906,
+  "end": 50.108
+ },
+ {
+  "word": "like",
+  "start": 50.148,
+  "end": 50.4
+ },
+ {
+  "word": "invisible",
+  "start": 50.44,
+  "end": 50.945
+ },
+ {
+  "word": "dust",
+  "start": 50.985,
+  "end": 51.237
+ },
+ {
+  "word": "on",
+  "start": 51.277,
+  "end": 51.429
+ },
+ {
+  "word": "a",
+  "start": 51.469,
+  "end": 51.57
+ },
+ {
+  "word": "picnic",
+  "start": 51.61,
+  "end": 51.963
+ },
+ {
+  "word": "blanket:",
+  "start": 52.003,
+  "end": 52.457
+ },
+ {
+  "word": "tiny",
+  "start": 52.497,
+  "end": 52.749
+ },
+ {
+  "word": "amounts,",
+  "start": 52.789,
+  "end": 53.243
+ },
+ {
+  "word": "clinging",
+  "start": 53.283,
+  "end": 53.738
+ },
+ {
+  "word": "to",
+  "start": 53.778,
+  "end": 53.929
+ },
+ {
+  "word": "soil,",
+  "start": 53.969,
+  "end": 54.272
+ },
+ {
+  "word": "food,",
+  "start": 54.312,
+  "end": 54.615
+ },
+ {
+  "word": "and",
+  "start": 54.655,
+  "end": 54.856
+ },
+ {
+  "word": "skin.",
+  "start": 54.896,
+  "end": 55.199
+ },
+ {
+  "word": "Workers",
+  "start": 55.199,
+  "end": 55.539
+ },
+ {
+  "word": "removed",
+  "start": 55.579,
+  "end": 55.918
+ },
+ {
+  "word": "contaminated",
+  "start": 55.958,
+  "end": 56.51
+ },
+ {
+  "word": "soil",
+  "start": 56.55,
+  "end": 56.763
+ },
+ {
+  "word": "and",
+  "start": 56.803,
+  "end": 56.972
+ },
+ {
+  "word": "buildings,",
+  "start": 57.012,
+  "end": 57.479
+ },
+ {
+  "word": "and",
+  "start": 57.519,
+  "end": 57.689
+ },
+ {
+  "word": "the",
+  "start": 57.729,
+  "end": 57.899
+ },
+ {
+  "word": "worst",
+  "start": 57.939,
+  "end": 58.194
+ },
+ {
+  "word": "land",
+  "start": 58.234,
+  "end": 58.446
+ },
+ {
+  "word": "slowly",
+  "start": 58.486,
+  "end": 58.783
+ },
+ {
+  "word": "became",
+  "start": 58.823,
+  "end": 59.12
+ },
+ {
+  "word": "an",
+  "start": 59.16,
+  "end": 59.288
+ },
+ {
+  "word": "oak",
+  "start": 59.328,
+  "end": 59.497
+ },
+ {
+  "word": "forest",
+  "start": 59.537,
+  "end": 59.835
+ },
+ {
+  "word": "park.",
+  "start": 59.875,
+  "end": 60.129
+ },
+ {
+  "word": "Europe",
+  "start": 60.129,
+  "end": 60.394
+ },
+ {
+  "word": "answered",
+  "start": 60.434,
+  "end": 60.774
+ },
+ {
+  "word": "with",
+  "start": 60.814,
+  "end": 61.003
+ },
+ {
+  "word": "the",
+  "start": 61.043,
+  "end": 61.194
+ },
+ {
+  "word": "Seveso",
+  "start": 61.234,
+  "end": 61.498
+ },
+ {
+  "word": "Directive,",
+  "start": 61.538,
+  "end": 61.954
+ },
+ {
+  "word": "forcing",
+  "start": 61.994,
+  "end": 62.296
+ },
+ {
+  "word": "chemical",
+  "start": 62.336,
+  "end": 62.676
+ },
+ {
+  "word": "plants",
+  "start": 62.716,
+  "end": 62.981
+ },
+ {
+  "word": "to",
+  "start": 63.021,
+  "end": 63.134
+ },
+ {
+  "word": "plan",
+  "start": 63.174,
+  "end": 63.363
+ },
+ {
+  "word": "for",
+  "start": 63.403,
+  "end": 63.554
+ },
+ {
+  "word": "major",
+  "start": 63.594,
+  "end": 63.821
+ },
+ {
+  "word": "accidents.",
+  "start": 63.861,
+  "end": 64.276
+ },
+ {
+  "word": "Today,",
+  "start": 64.276,
+  "end": 64.591
+ },
+ {
+  "word": "those",
+  "start": 64.631,
+  "end": 64.901
+ },
+ {
+  "word": "oaks",
+  "start": 64.941,
+  "end": 65.167
+ },
+ {
+  "word": "stand",
+  "start": 65.207,
+  "end": 65.477
+ },
+ {
+  "word": "where",
+  "start": 65.517,
+  "end": 65.787
+ },
+ {
+  "word": "the",
+  "start": 65.827,
+  "end": 66.007
+ },
+ {
+  "word": "cloud",
+  "start": 66.047,
+  "end": 66.317
+ },
+ {
+  "word": "fell,",
+  "start": 66.357,
+  "end": 66.627
+ },
+ {
+  "word": "reminding",
+  "start": 66.667,
+  "end": 67.117
+ },
+ {
+  "word": "every",
+  "start": 67.157,
+  "end": 67.427
+ },
+ {
+  "word": "factory:",
+  "start": 67.467,
+  "end": 67.872
+ },
+ {
+  "word": "safety",
+  "start": 67.912,
+  "end": 68.227
+ },
+ {
+  "word": "must",
+  "start": 68.267,
+  "end": 68.492
+ },
+ {
+  "word": "come",
+  "start": 68.532,
+  "end": 68.757
+ },
+ {
+  "word": "before",
+  "start": 68.797,
+  "end": 69.112
+ },
+ {
+  "word": "silence.",
+  "start": 69.152,
+  "end": 69.558
+ }
+]

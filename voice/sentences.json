@@ -1,0 +1,140 @@
+{
+ "full_duration": 69.557542,
+ "sentence_sum_raw": 76.319,
+ "scale": 0.9114053119144643,
+ "sentences": [
+  {
+   "sentence": "A white cloud drifted over an Italian town, and its gardens turned poisonous overnight.",
+   "start": 0.0,
+   "end": 4.201,
+   "duration": 4.201,
+   "words": 14
+  },
+  {
+   "sentence": "On the tenth of July, nineteen seventy-six, families in Seveso, near Milan, were enjoying a quiet Saturday.",
+   "start": 4.201,
+   "end": 9.347,
+   "duration": 5.146,
+   "words": 17
+  },
+  {
+   "sentence": "Next door in Meda, the ICMESA chemical plant made ingredients for disinfectants and weedkillers.",
+   "start": 9.347,
+   "end": 14.277,
+   "duration": 4.93,
+   "words": 14
+  },
+  {
+   "sentence": "A batch had stopped early.",
+   "start": 14.277,
+   "end": 15.805,
+   "duration": 1.528,
+   "words": 5
+  },
+  {
+   "sentence": "Inside one reactor, leftover heat kept cooking the mixture.",
+   "start": 15.805,
+   "end": 18.872,
+   "duration": 3.067,
+   "words": 9
+  },
+  {
+   "sentence": "With no cooling, the temperature climbed, and a runaway reaction began building pressure.",
+   "start": 18.872,
+   "end": 22.965,
+   "duration": 4.093,
+   "words": 13
+  },
+  {
+   "sentence": "At lunchtime, a safety disc burst, venting a cloud for about twenty minutes.",
+   "start": 22.965,
+   "end": 26.815,
+   "duration": 3.85,
+   "words": 13
+  },
+  {
+   "sentence": "Hidden inside was TCDD dioxin, among the most toxic substances known.",
+   "start": 26.815,
+   "end": 30.8,
+   "duration": 3.985,
+   "words": 11
+  },
+  {
+   "sentence": "At first, nobody knew.",
+   "start": 30.8,
+   "end": 32.273,
+   "duration": 1.474,
+   "words": 4
+  },
+  {
+   "sentence": "Then leaves withered, and thousands of small animals died.",
+   "start": 32.273,
+   "end": 35.421,
+   "duration": 3.148,
+   "words": 9
+  },
+  {
+   "sentence": "Children developed chloracne, a painful skin condition, and hundreds needed treatment.",
+   "start": 35.421,
+   "end": 39.136,
+   "duration": 3.715,
+   "words": 11
+  },
+  {
+   "sentence": "Luckily, scientists identified the dioxin.",
+   "start": 39.136,
+   "end": 41.339,
+   "duration": 2.203,
+   "words": 5
+  },
+  {
+   "sentence": "Unluckily, it had already settled across eighteen square kilometres.",
+   "start": 41.339,
+   "end": 44.702,
+   "duration": 3.364,
+   "words": 9
+  },
+  {
+   "sentence": "Officials drew three zones.",
+   "start": 44.702,
+   "end": 46.338,
+   "duration": 1.636,
+   "words": 4
+  },
+  {
+   "sentence": "More than seven hundred people closest to the plant were evacuated.",
+   "start": 46.338,
+   "end": 49.513,
+   "duration": 3.175,
+   "words": 11
+  },
+  {
+   "sentence": "Dioxin was like invisible dust on a picnic blanket: tiny amounts, clinging to soil, food, and skin.",
+   "start": 49.513,
+   "end": 55.199,
+   "duration": 5.686,
+   "words": 17
+  },
+  {
+   "sentence": "Workers removed contaminated soil and buildings, and the worst land slowly became an oak forest park.",
+   "start": 55.199,
+   "end": 60.129,
+   "duration": 4.93,
+   "words": 16
+  },
+  {
+   "sentence": "Europe answered with the Seveso Directive, forcing chemical plants to plan for major accidents.",
+   "start": 60.129,
+   "end": 64.276,
+   "duration": 4.147,
+   "words": 14
+  },
+  {
+   "sentence": "Today, those oaks stand where the cloud fell, reminding every factory: safety must come before silence.",
+   "start": 64.276,
+   "end": 69.558,
+   "duration": 5.281,
+   "words": 16
+  }
+ ]
+}
